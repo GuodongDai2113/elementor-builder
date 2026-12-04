@@ -1,0 +1,1174 @@
+{
+  "widget": "wc-add-to-cart",
+  "plugin": "elementor-pro",
+  "source": "modules/woocommerce/widgets/add-to-cart.php",
+  "pageEditorSupported": false,
+  "nested": false,
+  "file": "wc-add-to-cart.json",
+  "controlDeclarations": 58,
+  "scope": "静态经典控件声明，不是完整运行时 schema 或可直接保存的 settings；父类/trait 分源保留，不模拟覆盖顺序、skin、模块钩子及动态注册。",
+  "sources": [
+    {
+      "plugin": "elementor-pro",
+      "path": "modules/woocommerce/widgets/add-to-cart.php",
+      "sha256": "9514a0f13349d35a9807d71cc01b1c6e64c83b89a85b412abcb6e81e76d8c321",
+      "class": "ElementorPro\\Modules\\Woocommerce\\Widgets\\Add_To_Cart",
+      "controls": [
+        {
+          "key": "product_id",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 77,
+          "constraints": {
+            "type": {
+              "phpExpression": "Module :: QUERY_CONTROL_ID"
+            }
+          },
+          "optionsSource": []
+        },
+        {
+          "key": "show_quantity",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 93,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            }
+          }
+        },
+        {
+          "key": "quantity",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 104,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: NUMBER"
+            },
+            "default": 1,
+            "condition": {
+              "show_quantity": ""
+            }
+          }
+        },
+        {
+          "key": "layout",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 128,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            }
+          },
+          "optionKeys": [
+            "",
+            "stacked",
+            "auto"
+          ]
+        },
+        {
+          "key": "link",
+          "method": "update_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 145,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: HIDDEN"
+            },
+            "default": {
+              "url": ""
+            }
+          }
+        },
+        {
+          "key": "text",
+          "method": "update_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 155,
+          "constraints": {
+            "default": {
+              "phpExpression": "esc_html__ ( 'Add to Cart' , 'elementor-pro' )"
+            }
+          }
+        },
+        {
+          "key": "selected_icon",
+          "method": "update_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 170,
+          "constraints": {
+            "default": {
+              "value": "fas fa-shopping-cart",
+              "library": "fa-solid"
+            }
+          }
+        },
+        {
+          "key": "size",
+          "method": "update_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 180,
+          "constraints": {
+            "condition": {
+              "show_quantity": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "plugin": "elementor",
+      "path": "includes/base/widget-base.php",
+      "sha256": "60e0be31c629186c35c0a4e58234d034f0f7b259d7736e8848d2726ddfba0aef",
+      "class": "Elementor\\Widget_Base",
+      "controls": [
+        {
+          "key": "_skin",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 310,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: HIDDEN"
+            },
+            "default": {
+              "phpExpression": "$default_value"
+            }
+          }
+        },
+        {
+          "key": "_skin",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 319,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": {
+              "phpExpression": "$default_value"
+            }
+          },
+          "optionsSource": {
+            "phpExpression": "$skin_options"
+          }
+        }
+      ]
+    },
+    {
+      "plugin": "elementor",
+      "path": "includes/base/element-base.php",
+      "sha256": "3621e8eec65d41182f2213c0fb2c7a5da2d9e595b673c9c584ae39e10200c596",
+      "class": "Elementor\\Element_Base",
+      "controls": [
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotate_popover{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 918,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: POPOVER_TOGGLE"
+            },
+            "return_value": {
+              "phpExpression": "$transform_return_value"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotateZ_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 930,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotate_3d{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 952,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotateX_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 969,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_3d{$tab}!\" => '' , \"_transform_rotate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotateY_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 992,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_3d{$tab}!\" => '' , \"_transform_rotate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_perspective_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1015,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "max": 1000
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_popover{$tab}!\" => '' , \"_transform_rotate_3d{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_translate_popover{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1038,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: POPOVER_TOGGLE"
+            },
+            "return_value": {
+              "phpExpression": "$transform_return_value"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_translateX_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1050,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "size_units": [
+              "px",
+              "%",
+              "em",
+              "rem",
+              "vw",
+              "custom"
+            ],
+            "range": {
+              "%": {
+                "min": -100,
+                "max": 100
+              },
+              "px": {
+                "min": -1000,
+                "max": 1000
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_translate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_translateY_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1076,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "size_units": [
+              "px",
+              "%",
+              "em",
+              "rem",
+              "vh",
+              "custom"
+            ],
+            "range": {
+              "%": {
+                "min": -100,
+                "max": 100
+              },
+              "px": {
+                "min": -1000,
+                "max": 1000
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_translate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_scale_popover{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1104,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: POPOVER_TOGGLE"
+            },
+            "return_value": {
+              "phpExpression": "$transform_return_value"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_keep_proportions{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1116,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            },
+            "default": "yes"
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_scale_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1127,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "max": 2,
+                "step": 0.1
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_scale_popover{$tab}!\" => '' , \"_transform_keep_proportions{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_scaleX_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1149,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "max": 2,
+                "step": 0.1
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_scale_popover{$tab}!\" => '' , \"_transform_keep_proportions{$tab}\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_scaleY_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1171,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "max": 2,
+                "step": 0.1
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_scale_popover{$tab}!\" => '' , \"_transform_keep_proportions{$tab}\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_skew_popover{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1195,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: POPOVER_TOGGLE"
+            },
+            "return_value": {
+              "phpExpression": "$transform_return_value"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_skewX_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1207,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_skew_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_skewY_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1229,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_skew_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_flipX_effect{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1253,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            }
+          },
+          "optionKeys": [
+            "transform"
+          ]
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_flipY_effect{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1272,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            }
+          },
+          "optionKeys": [
+            "transform"
+          ]
+        },
+        {
+          "key": "_transform_transition_hover",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1292,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": 0,
+                "max": 10000,
+                "step": 100
+              }
+            }
+          }
+        },
+        {
+          "key": "motion_fx_transform_x_anchor_point",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1346,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            },
+            "conditions": {
+              "phpExpression": "$transform_origin_conditions"
+            }
+          },
+          "optionKeys": [
+            "left",
+            "center",
+            "right"
+          ]
+        },
+        {
+          "key": "motion_fx_transform_y_anchor_point",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1374,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            },
+            "conditions": {
+              "phpExpression": "$transform_origin_conditions"
+            }
+          },
+          "optionKeys": [
+            "top",
+            "center",
+            "bottom"
+          ]
+        },
+        {
+          "key": {
+            "phpExpression": "'hide_' . $breakpoint_key"
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1419,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            },
+            "default": "",
+            "return_value": {
+              "phpExpression": "'hidden-' . $breakpoint_key"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "plugin": "elementor",
+      "path": "includes/base/controls-stack.php",
+      "sha256": "16cb468248525bd7cfb408d2694801cf6517d6b070d9b4f52dd3911e679e1259",
+      "class": "Elementor\\Controls_Stack",
+      "controls": [
+        {
+          "key": {
+            "phpExpression": "$control_args [ 'parent' ]"
+          },
+          "method": "update_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 984,
+          "constraints": {}
+        }
+      ]
+    },
+    {
+      "plugin": "elementor",
+      "path": "includes/widgets/traits/button-trait.php",
+      "sha256": "61c1aa88663851030ec5729ad0a3f8aa5d3d653e9b414be18afc167f8b4692e2",
+      "class": "Elementor\\Includes\\Widgets\\Traits\\Button_Trait",
+      "controls": [
+        {
+          "key": "button_type",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 64,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": "",
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          },
+          "optionKeys": [
+            "",
+            "info",
+            "success",
+            "warning",
+            "danger"
+          ]
+        },
+        {
+          "key": "text",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 82,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "default": {
+              "phpExpression": "$args [ 'button_default_text' ]"
+            },
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "link",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 96,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: URL"
+            },
+            "default": {
+              "url": "#"
+            },
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "size",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 111,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": "sm",
+            "condition": {
+              "phpExpression": "array_merge ( $args [ 'section_condition' ] , [ 'size[value]!' => 'sm' ] )"
+            }
+          },
+          "optionsSource": {
+            "phpExpression": "self :: get_button_sizes ( )"
+          }
+        },
+        {
+          "key": "selected_icon",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 123,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: ICONS"
+            },
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          }
+        },
+        {
+          "key": "icon_align",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 136,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            },
+            "default": {
+              "phpExpression": "is_rtl ( ) ? 'row-reverse' : 'row'"
+            },
+            "condition": {
+              "phpExpression": "array_merge ( $args [ 'section_condition' ] , [ 'text!' => '' , 'selected_icon[value]!' => '' , ] )"
+            }
+          },
+          "optionKeys": [
+            "row",
+            "row-reverse"
+          ]
+        },
+        {
+          "key": "icon_indent",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 170,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "size_units": [
+              "px",
+              "em",
+              "rem",
+              "custom"
+            ],
+            "range": {
+              "px": {
+                "max": 50
+              },
+              "em": {
+                "max": 5
+              },
+              "rem": {
+                "max": 5
+              }
+            },
+            "condition": {
+              "phpExpression": "array_merge ( $args [ 'section_condition' ] , [ 'text!' => '' , 'selected_icon[value]!' => '' , ] )"
+            }
+          }
+        },
+        {
+          "key": "button_css_id",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 200,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "default": "",
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "align",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 247,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            },
+            "default": {
+              "phpExpression": "$args [ 'alignment_default' ]"
+            },
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          },
+          "optionKeys": [
+            "left",
+            "center",
+            "right",
+            "justify"
+          ]
+        },
+        {
+          "key": "content_align",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 276,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            },
+            "default": {
+              "phpExpression": "$args [ 'content_alignment_default' ]"
+            },
+            "condition": {
+              "phpExpression": "array_merge ( $args [ 'section_condition' ] , [ 'align' => 'justify' ] )"
+            }
+          },
+          "optionKeys": [
+            "start",
+            "center",
+            "end",
+            "space-between"
+          ]
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Typography :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 308,
+          "constraints": {
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          },
+          "prefix": "typography"
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Text_Shadow :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 320,
+          "constraints": {
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          },
+          "prefix": "text_shadow"
+        },
+        {
+          "key": "button_text_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 341,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            },
+            "default": "",
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Background :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 354,
+          "constraints": {
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            },
+            "exclude": [
+              "image"
+            ],
+            "types": [
+              "classic",
+              "gradient"
+            ],
+            "fields_options": {
+              "background": {
+                "default": "classic"
+              },
+              "color": {
+                "global": {
+                  "default": {
+                    "phpExpression": "Global_Colors :: COLOR_ACCENT"
+                  }
+                }
+              }
+            }
+          },
+          "prefix": "background"
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Box_Shadow :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 375,
+          "constraints": {
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          },
+          "prefix": "button_box_shadow"
+        },
+        {
+          "key": "hover_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 394,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            },
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Background :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 407,
+          "constraints": {
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            },
+            "exclude": [
+              "image"
+            ],
+            "types": [
+              "classic",
+              "gradient"
+            ],
+            "fields_options": {
+              "background": {
+                "default": "classic"
+              }
+            }
+          },
+          "prefix": "button_background_hover"
+        },
+        {
+          "key": "button_hover_border_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 423,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            },
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Box_Shadow :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 435,
+          "constraints": {
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          },
+          "prefix": "button_hover_box_shadow"
+        },
+        {
+          "key": "button_hover_transition_duration",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 444,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "default": {
+              "unit": "s"
+            },
+            "size_units": [
+              "s",
+              "ms",
+              "custom"
+            ]
+          }
+        },
+        {
+          "key": "hover_animation",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 459,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: HOVER_ANIMATION"
+            },
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Border :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 472,
+          "constraints": {
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          },
+          "prefix": "border"
+        },
+        {
+          "key": "border_radius",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 482,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: DIMENSIONS"
+            },
+            "size_units": [
+              "px",
+              "%",
+              "em",
+              "rem",
+              "custom"
+            ],
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          }
+        },
+        {
+          "key": "text_padding",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 495,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: DIMENSIONS"
+            },
+            "size_units": [
+              "px",
+              "%",
+              "em",
+              "rem",
+              "vw",
+              "custom"
+            ],
+            "condition": {
+              "phpExpression": "$args [ 'section_condition' ]"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

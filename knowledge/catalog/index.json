@@ -1,0 +1,1252 @@
+{
+  "versions": {
+    "elementor": "4.3.1",
+    "elementor-pro": "4.4.1"
+  },
+  "verifiedDate": "2026-12-03",
+  "atomicIncluded": false,
+  "widgets": [
+    {
+      "widget": "accordion",
+      "plugin": "elementor",
+      "source": "includes/widgets/accordion.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "accordion.json",
+      "controlDeclarations": 51
+    },
+    {
+      "widget": "alert",
+      "plugin": "elementor",
+      "source": "includes/widgets/alert.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "alert.json",
+      "controlDeclarations": 46
+    },
+    {
+      "widget": "audio",
+      "plugin": "elementor",
+      "source": "includes/widgets/audio.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "audio.json",
+      "controlDeclarations": 38
+    },
+    {
+      "widget": "button",
+      "plugin": "elementor",
+      "source": "includes/widgets/button.php",
+      "pageEditorSupported": true,
+      "nested": false,
+      "file": "button.json",
+      "controlDeclarations": 50
+    },
+    {
+      "widget": "contact-buttons",
+      "plugin": "elementor",
+      "source": "modules/floating-buttons/widgets/contact-buttons.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "counter",
+      "plugin": "elementor",
+      "source": "includes/widgets/counter.php",
+      "pageEditorSupported": true,
+      "nested": false,
+      "file": "counter.json",
+      "controlDeclarations": 50
+    },
+    {
+      "widget": "divider",
+      "plugin": "elementor",
+      "source": "includes/widgets/divider.php",
+      "pageEditorSupported": true,
+      "nested": false,
+      "file": "divider.json",
+      "controlDeclarations": 56
+    },
+    {
+      "widget": "floating-bars-var-1",
+      "plugin": "elementor",
+      "source": "modules/floating-buttons/widgets/floating-bars-var-1.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "floating-bars-var-1.json",
+      "controlDeclarations": 86
+    },
+    {
+      "widget": "google_maps",
+      "plugin": "elementor",
+      "source": "includes/widgets/google-maps.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "google_maps.json",
+      "controlDeclarations": 32
+    },
+    {
+      "widget": "heading",
+      "plugin": "elementor",
+      "source": "includes/widgets/heading.php",
+      "pageEditorSupported": true,
+      "nested": false,
+      "file": "heading.json",
+      "controlDeclarations": 38
+    },
+    {
+      "widget": "html",
+      "plugin": "elementor",
+      "source": "includes/widgets/html.php",
+      "pageEditorSupported": true,
+      "nested": false,
+      "file": "html.json",
+      "controlDeclarations": 27
+    },
+    {
+      "widget": "icon",
+      "plugin": "elementor",
+      "source": "includes/widgets/icon.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "icon.json",
+      "controlDeclarations": 42
+    },
+    {
+      "widget": "icon-box",
+      "plugin": "elementor",
+      "source": "includes/widgets/icon-box.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "icon-box.json",
+      "controlDeclarations": 58
+    },
+    {
+      "widget": "icon-list",
+      "plugin": "elementor",
+      "source": "includes/widgets/icon-list.php",
+      "pageEditorSupported": true,
+      "nested": false,
+      "file": "icon-list.json",
+      "controlDeclarations": 53
+    },
+    {
+      "widget": "image",
+      "plugin": "elementor",
+      "source": "includes/widgets/image.php",
+      "pageEditorSupported": true,
+      "nested": false,
+      "file": "image.json",
+      "controlDeclarations": 54
+    },
+    {
+      "widget": "image-box",
+      "plugin": "elementor",
+      "source": "includes/widgets/image-box.php",
+      "pageEditorSupported": true,
+      "nested": false,
+      "file": "image-box.json",
+      "controlDeclarations": 59
+    },
+    {
+      "widget": "image-carousel",
+      "plugin": "elementor",
+      "source": "includes/widgets/image-carousel.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "image-carousel.json",
+      "controlDeclarations": 66
+    },
+    {
+      "widget": "image-gallery",
+      "plugin": "elementor",
+      "source": "includes/widgets/image-gallery.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "image-gallery.json",
+      "controlDeclarations": 42
+    },
+    {
+      "widget": "link-in-bio",
+      "plugin": "elementor",
+      "source": "modules/link-in-bio/widgets/link-in-bio.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "link-in-bio.json",
+      "controlDeclarations": 88
+    },
+    {
+      "widget": "menu-anchor",
+      "plugin": "elementor",
+      "source": "includes/widgets/menu-anchor.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "menu-anchor.json",
+      "controlDeclarations": 27
+    },
+    {
+      "widget": "nested-accordion",
+      "plugin": "elementor",
+      "source": "modules/nested-accordion/widgets/nested-accordion.php",
+      "pageEditorSupported": false,
+      "nested": true,
+      "file": "nested-accordion.json",
+      "controlDeclarations": 54
+    },
+    {
+      "widget": "nested-tabs",
+      "plugin": "elementor",
+      "source": "modules/nested-tabs/widgets/nested-tabs.php",
+      "pageEditorSupported": false,
+      "nested": true,
+      "file": "nested-tabs.json",
+      "controlDeclarations": 74
+    },
+    {
+      "widget": "progress",
+      "plugin": "elementor",
+      "source": "includes/widgets/progress.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "progress.json",
+      "controlDeclarations": 43
+    },
+    {
+      "widget": "rating",
+      "plugin": "elementor",
+      "source": "includes/widgets/rating.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "rating.json",
+      "controlDeclarations": 34
+    },
+    {
+      "widget": "read-more",
+      "plugin": "elementor",
+      "source": "includes/widgets/read-more.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "read-more.json",
+      "controlDeclarations": 27
+    },
+    {
+      "widget": "shortcode",
+      "plugin": "elementor",
+      "source": "includes/widgets/shortcode.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "shortcode.json",
+      "controlDeclarations": 27
+    },
+    {
+      "widget": "sidebar",
+      "plugin": "elementor",
+      "source": "includes/widgets/sidebar.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "sidebar.json",
+      "controlDeclarations": 27
+    },
+    {
+      "widget": "social-icons",
+      "plugin": "elementor",
+      "source": "includes/widgets/social-icons.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "social-icons.json",
+      "controlDeclarations": 48
+    },
+    {
+      "widget": "spacer",
+      "plugin": "elementor",
+      "source": "includes/widgets/spacer.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "spacer.json",
+      "controlDeclarations": 27
+    },
+    {
+      "widget": "star-rating",
+      "plugin": "elementor",
+      "source": "includes/widgets/star-rating.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "star-rating.json",
+      "controlDeclarations": 40
+    },
+    {
+      "widget": "tabs",
+      "plugin": "elementor",
+      "source": "includes/widgets/tabs.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "tabs.json",
+      "controlDeclarations": 45
+    },
+    {
+      "widget": "testimonial",
+      "plugin": "elementor",
+      "source": "includes/widgets/testimonial.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "testimonial.json",
+      "controlDeclarations": 46
+    },
+    {
+      "widget": "text-editor",
+      "plugin": "elementor",
+      "source": "includes/widgets/text-editor.php",
+      "pageEditorSupported": true,
+      "nested": false,
+      "file": "text-editor.json",
+      "controlDeclarations": 47
+    },
+    {
+      "widget": "text-path",
+      "plugin": "elementor",
+      "source": "modules/shapes/widgets/text-path.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "text-path.json",
+      "controlDeclarations": 50
+    },
+    {
+      "widget": "toggle",
+      "plugin": "elementor",
+      "source": "includes/widgets/toggle.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "toggle.json",
+      "controlDeclarations": 52
+    },
+    {
+      "widget": "video",
+      "plugin": "elementor",
+      "source": "includes/widgets/video.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "video.json",
+      "controlDeclarations": 71
+    },
+    {
+      "widget": "animated-headline",
+      "plugin": "elementor-pro",
+      "source": "modules/animated-headline/widgets/animated-headline.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "animated-headline.json",
+      "controlDeclarations": 54
+    },
+    {
+      "widget": "archive-posts",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-builder/widgets/archive-posts.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "archive-posts.json",
+      "controlDeclarations": 75
+    },
+    {
+      "widget": "author-box",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-elements/widgets/author-box.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "author-box.json",
+      "controlDeclarations": 66
+    },
+    {
+      "widget": "blockquote",
+      "plugin": "elementor-pro",
+      "source": "modules/blockquote/widgets/blockquote.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "blockquote.json",
+      "controlDeclarations": 72
+    },
+    {
+      "widget": "breadcrumbs",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-elements/widgets/breadcrumbs.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "breadcrumbs.json",
+      "controlDeclarations": 32
+    },
+    {
+      "widget": "call-to-action",
+      "plugin": "elementor-pro",
+      "source": "modules/call-to-action/widgets/call-to-action.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "call-to-action.json",
+      "controlDeclarations": 105
+    },
+    {
+      "widget": "code-highlight",
+      "plugin": "elementor-pro",
+      "source": "modules/code-highlight/widgets/code-highlight.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "code-highlight.json",
+      "controlDeclarations": 35
+    },
+    {
+      "widget": "contact-buttons-var-1",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/contact-buttons-var-1.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons-var-1.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "contact-buttons-var-10",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/contact-buttons-var-10.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons-var-10.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "contact-buttons-var-3",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/contact-buttons-var-3.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons-var-3.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "contact-buttons-var-4",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/contact-buttons-var-4.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons-var-4.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "contact-buttons-var-5",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/contact-buttons-var-5.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons-var-5.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "contact-buttons-var-6",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/contact-buttons-var-6.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons-var-6.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "contact-buttons-var-7",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/contact-buttons-var-7.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons-var-7.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "contact-buttons-var-8",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/contact-buttons-var-8.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons-var-8.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "contact-buttons-var-9",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/contact-buttons-var-9.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "contact-buttons-var-9.json",
+      "controlDeclarations": 168
+    },
+    {
+      "widget": "countdown",
+      "plugin": "elementor-pro",
+      "source": "modules/countdown/widgets/countdown.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "countdown.json",
+      "controlDeclarations": 64
+    },
+    {
+      "widget": "facebook-button",
+      "plugin": "elementor-pro",
+      "source": "modules/social/widgets/facebook-button.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "facebook-button.json",
+      "controlDeclarations": 35
+    },
+    {
+      "widget": "facebook-comments",
+      "plugin": "elementor-pro",
+      "source": "modules/social/widgets/facebook-comments.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "facebook-comments.json",
+      "controlDeclarations": 31
+    },
+    {
+      "widget": "facebook-embed",
+      "plugin": "elementor-pro",
+      "source": "modules/social/widgets/facebook-embed.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "facebook-embed.json",
+      "controlDeclarations": 35
+    },
+    {
+      "widget": "facebook-page",
+      "plugin": "elementor-pro",
+      "source": "modules/social/widgets/facebook-page.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "facebook-page.json",
+      "controlDeclarations": 33
+    },
+    {
+      "widget": "flip-box",
+      "plugin": "elementor-pro",
+      "source": "modules/flip-box/widgets/flip-box.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "flip-box.json",
+      "controlDeclarations": 101
+    },
+    {
+      "widget": "floating-bars-var-2",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/floating-bars-var-2.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "floating-bars-var-2.json",
+      "controlDeclarations": 95
+    },
+    {
+      "widget": "floating-bars-var-3",
+      "plugin": "elementor-pro",
+      "source": "modules/floating-buttons/widgets/floating-bars-var-3.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "floating-bars-var-3.json",
+      "controlDeclarations": 104
+    },
+    {
+      "widget": "form",
+      "plugin": "elementor-pro",
+      "source": "modules/forms/widgets/form.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "form.json",
+      "controlDeclarations": 127
+    },
+    {
+      "widget": "gallery",
+      "plugin": "elementor-pro",
+      "source": "modules/gallery/widgets/gallery.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "gallery.json",
+      "controlDeclarations": 88
+    },
+    {
+      "widget": "global",
+      "plugin": "elementor-pro",
+      "source": "modules/global-widget/widgets/global-widget.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "global.json",
+      "controlDeclarations": 26
+    },
+    {
+      "widget": "hotspot",
+      "plugin": "elementor-pro",
+      "source": "modules/hotspot/widgets/hotspot.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "hotspot.json",
+      "controlDeclarations": 103
+    },
+    {
+      "widget": "link-in-bio-var-2",
+      "plugin": "elementor-pro",
+      "source": "modules/link-in-bio/widgets/link-in-bio-var-2.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "link-in-bio-var-2.json",
+      "controlDeclarations": 88
+    },
+    {
+      "widget": "link-in-bio-var-3",
+      "plugin": "elementor-pro",
+      "source": "modules/link-in-bio/widgets/link-in-bio-var-3.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "link-in-bio-var-3.json",
+      "controlDeclarations": 88
+    },
+    {
+      "widget": "link-in-bio-var-4",
+      "plugin": "elementor-pro",
+      "source": "modules/link-in-bio/widgets/link-in-bio-var-4.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "link-in-bio-var-4.json",
+      "controlDeclarations": 88
+    },
+    {
+      "widget": "link-in-bio-var-5",
+      "plugin": "elementor-pro",
+      "source": "modules/link-in-bio/widgets/link-in-bio-var-5.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "link-in-bio-var-5.json",
+      "controlDeclarations": 88
+    },
+    {
+      "widget": "link-in-bio-var-6",
+      "plugin": "elementor-pro",
+      "source": "modules/link-in-bio/widgets/link-in-bio-var-6.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "link-in-bio-var-6.json",
+      "controlDeclarations": 88
+    },
+    {
+      "widget": "link-in-bio-var-7",
+      "plugin": "elementor-pro",
+      "source": "modules/link-in-bio/widgets/link-in-bio-var-7.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "link-in-bio-var-7.json",
+      "controlDeclarations": 108
+    },
+    {
+      "widget": "login",
+      "plugin": "elementor-pro",
+      "source": "modules/forms/widgets/login.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "login.json",
+      "controlDeclarations": 69
+    },
+    {
+      "widget": "loop-carousel",
+      "plugin": "elementor-pro",
+      "source": "modules/loop-builder/widgets/loop-carousel.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "loop-carousel.json",
+      "controlDeclarations": 124
+    },
+    {
+      "widget": "loop-grid",
+      "plugin": "elementor-pro",
+      "source": "modules/loop-builder/widgets/loop-grid.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "loop-grid.json",
+      "controlDeclarations": 107
+    },
+    {
+      "widget": "lottie",
+      "plugin": "elementor-pro",
+      "source": "modules/lottie/widgets/lottie.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "lottie.json",
+      "controlDeclarations": 59
+    },
+    {
+      "widget": "media-carousel",
+      "plugin": "elementor-pro",
+      "source": "modules/carousel/widgets/media-carousel.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "media-carousel.json",
+      "controlDeclarations": 83
+    },
+    {
+      "widget": "mega-menu",
+      "plugin": "elementor-pro",
+      "source": "modules/mega-menu/widgets/mega-menu.php",
+      "pageEditorSupported": false,
+      "nested": true,
+      "file": "mega-menu.json",
+      "controlDeclarations": 119
+    },
+    {
+      "widget": "nav-menu",
+      "plugin": "elementor-pro",
+      "source": "modules/nav-menu/widgets/nav-menu.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "nav-menu.json",
+      "controlDeclarations": 83
+    },
+    {
+      "widget": "nested-carousel",
+      "plugin": "elementor-pro",
+      "source": "modules/nested-carousel/widgets/nested-carousel.php",
+      "pageEditorSupported": false,
+      "nested": true,
+      "file": "nested-carousel.json",
+      "controlDeclarations": 72
+    },
+    {
+      "widget": "off-canvas",
+      "plugin": "elementor-pro",
+      "source": "modules/off-canvas/widgets/off-canvas.php",
+      "pageEditorSupported": false,
+      "nested": true,
+      "file": "off-canvas.json",
+      "controlDeclarations": 46
+    },
+    {
+      "widget": "paypal-button",
+      "plugin": "elementor-pro",
+      "source": "modules/payments/widgets/paypal-button.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "paypal-button.json",
+      "controlDeclarations": 81
+    },
+    {
+      "widget": "portfolio",
+      "plugin": "elementor-pro",
+      "source": "modules/posts/widgets/portfolio.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "portfolio.json",
+      "controlDeclarations": 48
+    },
+    {
+      "widget": "post-comments",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-elements/widgets/post-comments.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "post-comments.json",
+      "controlDeclarations": 30
+    },
+    {
+      "widget": "post-info",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-elements/widgets/post-info.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "post-info.json",
+      "controlDeclarations": 59
+    },
+    {
+      "widget": "post-navigation",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-elements/widgets/post-navigation.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "post-navigation.json",
+      "controlDeclarations": 52
+    },
+    {
+      "widget": "posts",
+      "plugin": "elementor-pro",
+      "source": "modules/posts/widgets/posts.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "posts.json",
+      "controlDeclarations": 72
+    },
+    {
+      "widget": "price-list",
+      "plugin": "elementor-pro",
+      "source": "modules/pricing/widgets/price-list.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "price-list.json",
+      "controlDeclarations": 51
+    },
+    {
+      "widget": "price-table",
+      "plugin": "elementor-pro",
+      "source": "modules/pricing/widgets/price-table.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "price-table.json",
+      "controlDeclarations": 100
+    },
+    {
+      "widget": "progress-tracker",
+      "plugin": "elementor-pro",
+      "source": "modules/progress-tracker/widgets/progress-tracker.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "progress-tracker.json",
+      "controlDeclarations": 54
+    },
+    {
+      "widget": "reviews",
+      "plugin": "elementor-pro",
+      "source": "modules/carousel/widgets/reviews.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "reviews.json",
+      "controlDeclarations": 87
+    },
+    {
+      "widget": "search",
+      "plugin": "elementor-pro",
+      "source": "modules/search/widgets/search.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "search.json",
+      "controlDeclarations": 110
+    },
+    {
+      "widget": "search-form",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-elements/widgets/search-form.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "search-form.json",
+      "controlDeclarations": 61
+    },
+    {
+      "widget": "share-buttons",
+      "plugin": "elementor-pro",
+      "source": "modules/share-buttons/widgets/share-buttons.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "share-buttons.json",
+      "controlDeclarations": 50
+    },
+    {
+      "widget": "sitemap",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-elements/widgets/sitemap.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "sitemap.json",
+      "controlDeclarations": 51
+    },
+    {
+      "widget": "slides",
+      "plugin": "elementor-pro",
+      "source": "modules/slides/widgets/slides.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "slides.json",
+      "controlDeclarations": 90
+    },
+    {
+      "widget": "stripe-button",
+      "plugin": "elementor-pro",
+      "source": "modules/payments/widgets/stripe-button.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "stripe-button.json",
+      "controlDeclarations": 88
+    },
+    {
+      "widget": "table-of-contents",
+      "plugin": "elementor-pro",
+      "source": "modules/table-of-contents/widgets/table-of-contents.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "table-of-contents.json",
+      "controlDeclarations": 69
+    },
+    {
+      "widget": "taxonomy-filter",
+      "plugin": "elementor-pro",
+      "source": "modules/loop-filter/widgets/taxonomy-filter.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "taxonomy-filter.json",
+      "controlDeclarations": 61
+    },
+    {
+      "widget": "template",
+      "plugin": "elementor-pro",
+      "source": "modules/library/widgets/template.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "template.json",
+      "controlDeclarations": 27
+    },
+    {
+      "widget": "testimonial-carousel",
+      "plugin": "elementor-pro",
+      "source": "modules/carousel/widgets/testimonial-carousel.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "testimonial-carousel.json",
+      "controlDeclarations": 83
+    },
+    {
+      "widget": "theme-archive-title",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-builder/widgets/archive-title.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "theme-archive-title.json",
+      "controlDeclarations": 40
+    },
+    {
+      "widget": "theme-page-title",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-builder/widgets/page-title.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "theme-page-title.json",
+      "controlDeclarations": 40
+    },
+    {
+      "widget": "theme-post-content",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-builder/widgets/post-content.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "theme-post-content.json",
+      "controlDeclarations": 34
+    },
+    {
+      "widget": "theme-post-excerpt",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-builder/widgets/post-excerpt.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "theme-post-excerpt.json",
+      "controlDeclarations": 35
+    },
+    {
+      "widget": "theme-post-featured-image",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-builder/widgets/post-featured-image.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "theme-post-featured-image.json",
+      "controlDeclarations": 55
+    },
+    {
+      "widget": "theme-post-title",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-builder/widgets/post-title.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "theme-post-title.json",
+      "controlDeclarations": 40
+    },
+    {
+      "widget": "theme-site-logo",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-builder/widgets/site-logo.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "theme-site-logo.json",
+      "controlDeclarations": 59
+    },
+    {
+      "widget": "theme-site-title",
+      "plugin": "elementor-pro",
+      "source": "modules/theme-builder/widgets/site-title.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "theme-site-title.json",
+      "controlDeclarations": 40
+    },
+    {
+      "widget": "video-playlist",
+      "plugin": "elementor-pro",
+      "source": "modules/video-playlist/widgets/video-playlist.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "video-playlist.json",
+      "controlDeclarations": 111
+    },
+    {
+      "widget": "wc-add-to-cart",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/add-to-cart.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "wc-add-to-cart.json",
+      "controlDeclarations": 58
+    },
+    {
+      "widget": "wc-archive-products",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/archive-products.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "wc-archive-products.json",
+      "controlDeclarations": 108
+    },
+    {
+      "widget": "wc-categories",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/categories.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "wc-categories.json",
+      "controlDeclarations": 45
+    },
+    {
+      "widget": "wc-elements",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/elements.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "wc-elements.json",
+      "controlDeclarations": 29
+    },
+    {
+      "widget": "wc-products",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/products-deprecated.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "wc-products.json",
+      "controlDeclarations": 97
+    },
+    {
+      "widget": "wc-single-elements",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/single-elements.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "wc-single-elements.json",
+      "controlDeclarations": 28
+    },
+    {
+      "widget": "woocommerce-archive-description",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/archive-description.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-archive-description.json",
+      "controlDeclarations": 30
+    },
+    {
+      "widget": "woocommerce-archive-products",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/archive-products-deprecated.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-archive-products.json",
+      "controlDeclarations": 106
+    },
+    {
+      "widget": "woocommerce-breadcrumb",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/breadcrumb.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-breadcrumb.json",
+      "controlDeclarations": 31
+    },
+    {
+      "widget": "woocommerce-cart",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/cart.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-cart.json",
+      "controlDeclarations": 160
+    },
+    {
+      "widget": "woocommerce-category-image",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/category-image.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-category-image.json",
+      "controlDeclarations": 55
+    },
+    {
+      "widget": "woocommerce-checkout-page",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/checkout.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-checkout-page.json",
+      "controlDeclarations": 246
+    },
+    {
+      "widget": "woocommerce-menu-cart",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/menu-cart.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-menu-cart.json",
+      "controlDeclarations": 132
+    },
+    {
+      "widget": "woocommerce-my-account",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/my-account.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-my-account.json",
+      "controlDeclarations": 136
+    },
+    {
+      "widget": "woocommerce-notices",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/notices.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-notices.json",
+      "controlDeclarations": 27
+    },
+    {
+      "widget": "woocommerce-product-add-to-cart",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-add-to-cart.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-add-to-cart.json",
+      "controlDeclarations": 66
+    },
+    {
+      "widget": "woocommerce-product-additional-information",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-additional-information.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-additional-information.json",
+      "controlDeclarations": 32
+    },
+    {
+      "widget": "woocommerce-product-content",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-content.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-content.json",
+      "controlDeclarations": 34
+    },
+    {
+      "widget": "woocommerce-product-data-tabs",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-data-tabs.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-data-tabs.json",
+      "controlDeclarations": 42
+    },
+    {
+      "widget": "woocommerce-product-images",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-images.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-images.json",
+      "controlDeclarations": 34
+    },
+    {
+      "widget": "woocommerce-product-meta",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-meta.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-meta.json",
+      "controlDeclarations": 45
+    },
+    {
+      "widget": "woocommerce-product-price",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-price.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-price.json",
+      "controlDeclarations": 34
+    },
+    {
+      "widget": "woocommerce-product-rating",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-rating.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-rating.json",
+      "controlDeclarations": 34
+    },
+    {
+      "widget": "woocommerce-product-related",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-related.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-related.json",
+      "controlDeclarations": 97
+    },
+    {
+      "widget": "woocommerce-product-short-description",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-short-description.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-short-description.json",
+      "controlDeclarations": 30
+    },
+    {
+      "widget": "woocommerce-product-stock",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-stock.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-stock.json",
+      "controlDeclarations": 29
+    },
+    {
+      "widget": "woocommerce-product-title",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-title.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-title.json",
+      "controlDeclarations": 40
+    },
+    {
+      "widget": "woocommerce-product-upsell",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/product-upsell.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-product-upsell.json",
+      "controlDeclarations": 96
+    },
+    {
+      "widget": "woocommerce-products",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/products.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-products.json",
+      "controlDeclarations": 99
+    },
+    {
+      "widget": "woocommerce-purchase-summary",
+      "plugin": "elementor-pro",
+      "source": "modules/woocommerce/widgets/purchase-summary.php",
+      "pageEditorSupported": false,
+      "nested": false,
+      "file": "woocommerce-purchase-summary.json",
+      "controlDeclarations": 117
+    }
+  ]
+}

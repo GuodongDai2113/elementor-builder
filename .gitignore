@@ -1,0 +1,8 @@
+node_modules/
+build/
+.elementor-builder/
+elementor-page/
+.agents/elementor-page/
+.env
+*.tgz
+__pycache__/

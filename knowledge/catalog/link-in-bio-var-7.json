@@ -1,0 +1,2215 @@
+{
+  "widget": "link-in-bio-var-7",
+  "plugin": "elementor-pro",
+  "source": "modules/link-in-bio/widgets/link-in-bio-var-7.php",
+  "pageEditorSupported": false,
+  "nested": false,
+  "file": "link-in-bio-var-7.json",
+  "controlDeclarations": 108,
+  "scope": "静态经典控件声明，不是完整运行时 schema 或可直接保存的 settings；父类/trait 分源保留，不模拟覆盖顺序、skin、模块钩子及动态注册。",
+  "sources": [
+    {
+      "plugin": "elementor-pro",
+      "path": "modules/link-in-bio/widgets/link-in-bio-var-7.php",
+      "sha256": "eb7a0adcb83adc69241cc991e960c58a10f66a6462ebd599c2aba6d9ef41eb2b",
+      "class": "ElementorPro\\Modules\\LinkInBio\\Widgets\\Link_In_Bio_Var_7",
+      "controls": [
+        {
+          "key": "cta_section_button_text",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 118,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "default": {
+              "phpExpression": "esc_html__ ( 'Download Resume' , 'elementor-pro' )"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_type",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 133,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": {
+              "phpExpression": "Social_Network_Provider :: FILE_DOWNLOAD"
+            }
+          }
+        },
+        {
+          "key": "cta_link_file",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 178,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: MEDIA"
+            },
+            "condition": {
+              "cta_link_type": {
+                "phpExpression": "Social_Network_Provider :: FILE_DOWNLOAD"
+              }
+            }
+          }
+        },
+        {
+          "key": "cta_link_url",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 194,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: URL"
+            },
+            "default": {
+              "is_external": true
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: URL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_mail",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 216,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: EMAIL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_mail_subject",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 234,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: EMAIL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_mail_body",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 252,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXTAREA"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: EMAIL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_number",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 270,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: TELEPHONE"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: WHATSAPP"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_location",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 289,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: URL"
+            },
+            "default": {
+              "is_external": true
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: WAZE"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_username",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 310,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: MESSENGER"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "$shape_divider_base_control_key"
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 382,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            }
+          },
+          "optionsSource": {
+            "phpExpression": "$shapes_options"
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "$shape_divider_base_control_key . '_color'"
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 391,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            },
+            "condition": {
+              "phpExpression": "[ \"$shape_divider_base_control_key!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "$shape_divider_base_control_key . '_width'"
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 405,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "default": {
+              "unit": "%"
+            },
+            "size_units": [
+              "%",
+              "vw",
+              "custom"
+            ],
+            "range": {
+              "%": {
+                "min": 100,
+                "max": 300,
+                "step": 1
+              },
+              "vw": {
+                "min": 100,
+                "max": 300,
+                "step": 1
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"$shape_divider_base_control_key\" => array_keys ( Shapes :: filter_shapes ( 'height_only' , Shapes :: FILTER_EXCLUDE ) ) , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "$shape_divider_base_control_key . '_height'"
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 441,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "size_units": [
+              "px",
+              "em",
+              "rem",
+              "custom"
+            ],
+            "range": {
+              "px": {
+                "max": 500
+              },
+              "em": {
+                "max": 50
+              },
+              "rem": {
+                "max": 50
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"$shape_divider_base_control_key!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "$shape_divider_base_control_key . '_negative'"
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 467,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            },
+            "condition": {
+              "phpExpression": "[ \"$shape_divider_base_control_key\" => array_keys ( Shapes :: filter_shapes ( 'has_negative' ) ) , ]"
+            }
+          }
+        },
+        {
+          "key": "bio_about_text_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 501,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Typography :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 512,
+          "constraints": {},
+          "prefix": "bio_about_typography"
+        },
+        {
+          "key": "icons_color_background",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 534,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            }
+          }
+        },
+        {
+          "key": "icons_color_text",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 572,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Typography :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 583,
+          "constraints": {},
+          "prefix": "icons_typography"
+        }
+      ]
+    },
+    {
+      "plugin": "elementor",
+      "path": "modules/link-in-bio/base/widget-link-in-bio-base.php",
+      "sha256": "29288445fb36c43e7e26571f792e7292faa4379755de605d2ce0969a3da38646",
+      "class": "Elementor\\Modules\\LinkInBio\\Base\\Widget_Link_In_Bio_Base",
+      "controls": [
+        {
+          "key": "image_links_image",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 249,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: MEDIA"
+            },
+            "default": {
+              "url": {
+                "phpExpression": "Utils :: get_placeholder_image_src ( )"
+              }
+            }
+          }
+        },
+        {
+          "key": "image_links_url",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 261,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: URL"
+            },
+            "default": {
+              "is_external": true
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "image_links",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 278,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: REPEATER"
+            },
+            "default": {
+              "phpExpression": "$config [ 'content' ] [ 'image_links_section' ] [ 'images_repeater_defaults' ] ? ? [ ]"
+            },
+            "fields": {
+              "phpExpression": "$repeater -> get_controls ( )"
+            }
+          }
+        },
+        {
+          "key": "cta_link_text",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 325,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "default": {
+              "phpExpression": "esc_html__ ( 'CTA link' , 'elementor' )"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_image",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 340,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: MEDIA"
+            },
+            "default": {
+              "url": {
+                "phpExpression": "Utils :: get_placeholder_image_src ( )"
+              }
+            }
+          }
+        },
+        {
+          "key": "cta_link_type",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 353,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": {
+              "phpExpression": "Social_Network_Provider :: URL"
+            }
+          }
+        },
+        {
+          "key": "cta_link_file",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 386,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: MEDIA"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: FILE_DOWNLOAD"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "cta_link_url",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 404,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: URL"
+            },
+            "default": {
+              "is_external": true
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: URL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_mail",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 426,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: EMAIL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_mail_subject",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 444,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: EMAIL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_mail_body",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 462,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXTAREA"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: EMAIL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_number",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 480,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: TELEPHONE"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: WHATSAPP"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_location",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 499,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: URL"
+            },
+            "default": {
+              "is_external": true
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: WAZE"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link_username",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 520,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "cta_link_type": [
+                {
+                  "phpExpression": "Social_Network_Provider :: MESSENGER"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "cta_link",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 538,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: REPEATER"
+            },
+            "default": {
+              "phpExpression": "$config [ 'content' ] [ 'cta_section' ] [ 'cta_repeater_defaults' ]"
+            },
+            "fields": {
+              "phpExpression": "$repeater -> get_controls ( )"
+            }
+          }
+        },
+        {
+          "key": "icon_text",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 582,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "icon_platform",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 595,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": {
+              "phpExpression": "Social_Network_Provider :: FACEBOOK"
+            }
+          }
+        },
+        {
+          "key": "icon_url",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 640,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: URL"
+            },
+            "default": {
+              "is_external": true
+            },
+            "condition": {
+              "icon_platform": [
+                {
+                  "phpExpression": "Social_Network_Provider :: VIMEO"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: FACEBOOK"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: SOUNDCLOUD"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: SPOTIFY"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: INSTAGRAM"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: LINKEDIN"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: PINTEREST"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: TIKTOK"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: TWITTER"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: YOUTUBE"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: APPLEMUSIC"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: BEHANCE"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: DRIBBBLE"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: SPOTIFY"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: SOUNDCLOUD"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: URL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "icon_mail",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 677,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "icon_platform": [
+                {
+                  "phpExpression": "Social_Network_Provider :: EMAIL"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "icon_mail_subject",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 698,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "icon_platform": [
+                {
+                  "phpExpression": "Social_Network_Provider :: EMAIL"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "icon_mail_body",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 713,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXTAREA"
+            },
+            "condition": {
+              "icon_platform": [
+                {
+                  "phpExpression": "Social_Network_Provider :: EMAIL"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "icon_number",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 728,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "icon_platform": [
+                {
+                  "phpExpression": "Social_Network_Provider :: TELEPHONE"
+                },
+                {
+                  "phpExpression": "Social_Network_Provider :: WHATSAPP"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "icon_location",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 750,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: URL"
+            },
+            "default": {
+              "is_external": true
+            },
+            "condition": {
+              "icon_platform": [
+                {
+                  "phpExpression": "Social_Network_Provider :: WAZE"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "icon_username",
+          "method": "add_control",
+          "receiver": "$repeater",
+          "responsive": false,
+          "line": 774,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXT"
+            },
+            "condition": {
+              "icon_platform": [
+                {
+                  "phpExpression": "Social_Network_Provider :: MESSENGER"
+                }
+              ]
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "icon",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 792,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: REPEATER"
+            },
+            "default": {
+              "phpExpression": "$config [ 'content' ] [ 'icon_section' ] [ 'default' ]"
+            },
+            "fields": {
+              "phpExpression": "$repeater -> get_controls ( )"
+            }
+          }
+        },
+        {
+          "key": "bio_heading",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 846,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXTAREA"
+            },
+            "default": {
+              "phpExpression": "esc_html__ ( 'Sara Parker' , 'elementor' )"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "bio_title",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 861,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXTAREA"
+            },
+            "default": {
+              "phpExpression": "$config [ 'content' ] [ 'bio_section' ] [ 'title' ] [ 'default' ]"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "bio_about",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 877,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXTAREA"
+            },
+            "default": {
+              "phpExpression": "esc_html__ ( 'About Me' , 'elementor' )"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "bio_description",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 892,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: TEXTAREA"
+            },
+            "default": {
+              "phpExpression": "$config [ 'content' ] [ 'bio_section' ] [ 'description' ] [ 'default' ]"
+            },
+            "dynamic": {
+              "active": true
+            }
+          }
+        },
+        {
+          "key": "identity_image_cover",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 929,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: MEDIA"
+            },
+            "default": {
+              "url": {
+                "phpExpression": "Utils :: get_placeholder_image_src ( )"
+              }
+            }
+          }
+        },
+        {
+          "key": "identity_image_cover_position",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 940,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "condition": {
+              "identity_image_cover[url]!": ""
+            }
+          },
+          "optionsSource": {
+            "phpExpression": "$this -> get_image_position_options ( )"
+          }
+        },
+        {
+          "key": "identity_image_style",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 970,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": {
+              "phpExpression": "$config [ 'content' ] [ 'identity_section' ] [ 'identity_image_style' ] [ 'default' ]"
+            }
+          },
+          "optionKeys": [
+            "profile",
+            "cover"
+          ]
+        },
+        {
+          "key": "identity_image",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 984,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: MEDIA"
+            },
+            "default": {
+              "url": {
+                "phpExpression": "Utils :: get_placeholder_image_src ( )"
+              }
+            }
+          }
+        },
+        {
+          "key": "identity_image_position",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 995,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "condition": {
+              "identity_image[url]!": ""
+            }
+          },
+          "optionsSource": {
+            "phpExpression": "$this -> get_image_position_options ( )"
+          }
+        },
+        {
+          "key": "image_links_height",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1031,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "default": {
+              "unit": "px"
+            },
+            "size_units": [
+              "px"
+            ],
+            "range": {
+              "px": {
+                "min": 0,
+                "max": 300,
+                "step": 1
+              }
+            }
+          }
+        },
+        {
+          "key": "cta_links_type",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1091,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": {
+              "phpExpression": "$config [ 'style' ] [ 'cta_section' ] [ 'has_link_type' ] [ 'default' ]"
+            }
+          },
+          "optionKeys": [
+            "button",
+            "link"
+          ]
+        },
+        {
+          "key": "cta_links_text_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1105,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            }
+          }
+        },
+        {
+          "key": "cta_links_background_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1125,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            },
+            "condition": {
+              "phpExpression": "$condition_if_has_links"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Typography :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1138,
+          "constraints": {},
+          "prefix": "cta_links_typography"
+        },
+        {
+          "key": "cta_links_corners",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1156,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": {
+              "phpExpression": "$config [ 'style' ] [ 'cta_section' ] [ 'has_corners' ] [ 'default' ]"
+            },
+            "condition": {
+              "phpExpression": "$condition_if_has_links"
+            }
+          },
+          "optionsSource": {
+            "phpExpression": "$config [ 'style' ] [ 'cta_section' ] [ 'has_corners' ] [ 'options' ]"
+          }
+        },
+        {
+          "key": "cta_links_padding",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1176,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: DIMENSIONS"
+            },
+            "default": {
+              "unit": "px",
+              "isLinked": false
+            },
+            "size_units": [
+              "px",
+              "%",
+              "em",
+              "rem"
+            ],
+            "condition": {
+              "phpExpression": "$condition_if_has_links"
+            }
+          }
+        },
+        {
+          "key": "cta_links_divider_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1204,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            }
+          }
+        },
+        {
+          "key": "cta_links_divider_width",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1215,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "default": {
+              "unit": "px"
+            },
+            "size_units": [
+              "px"
+            ],
+            "range": {
+              "px": {
+                "min": 0,
+                "max": 10,
+                "step": 1
+              }
+            }
+          }
+        },
+        {
+          "key": "bio_heading_text_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1301,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Typography :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1312,
+          "constraints": {},
+          "prefix": "bio_heading_typography"
+        },
+        {
+          "key": "bio_title_text_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1329,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Typography :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1340,
+          "constraints": {},
+          "prefix": "bio_title_typography"
+        },
+        {
+          "key": "bio_description_text_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1357,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Typography :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1368,
+          "constraints": {},
+          "prefix": "bio_description_typography"
+        },
+        {
+          "key": "icons_color",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1389,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: COLOR"
+            }
+          }
+        },
+        {
+          "key": "icons_size",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1400,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": "small"
+          },
+          "optionKeys": [
+            "small",
+            "medium",
+            "large"
+          ]
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Background :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1470,
+          "constraints": {
+            "types": [
+              "classic",
+              "gradient"
+            ],
+            "fields_options": {
+              "phpExpression": "$bg_image_field_options"
+            }
+          },
+          "prefix": "background_border_background_group"
+        },
+        {
+          "key": {
+            "phpExpression": "Group_Control_Background :: get_type ( )"
+          },
+          "method": "add_group_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1489,
+          "constraints": {
+            "types": [
+              "classic",
+              "gradient"
+            ],
+            "fields_options": {
+              "phpExpression": "$bg_overlay_image_field_options"
+            }
+          },
+          "prefix": "background_border_background_overlay_group"
+        },
+        {
+          "key": "background_overlay_opacity",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1499,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "default": {
+              "unit": "%",
+              "size": 0.5
+            },
+            "range": {
+              "%": {
+                "max": 1,
+                "min": 0.1,
+                "step": 0.01
+              }
+            },
+            "condition": {
+              "background_border_background_overlay_group_background!": ""
+            }
+          }
+        },
+        {
+          "key": "advanced_layout_full_width_custom",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1551,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            },
+            "default": ""
+          }
+        },
+        {
+          "key": "advanced_layout_width",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1562,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "default": {
+              "unit": "px"
+            },
+            "size_units": [
+              "px"
+            ],
+            "range": {
+              "px": {
+                "min": 0,
+                "max": 500,
+                "step": 1
+              }
+            },
+            "condition": {
+              "advanced_layout_full_width_custom": ""
+            }
+          }
+        },
+        {
+          "key": "advanced_layout_content_width",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1587,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "default": {
+              "unit": "px"
+            },
+            "size_units": [
+              "px"
+            ],
+            "range": {
+              "px": {
+                "min": 0,
+                "max": 400,
+                "step": 1
+              }
+            }
+          }
+        },
+        {
+          "key": "advanced_layout_full_screen_height",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1609,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            },
+            "default": "",
+            "return_value": "yes",
+            "condition": {
+              "advanced_layout_full_width_custom": "yes"
+            }
+          }
+        },
+        {
+          "key": "advanced_layout_full_screen_height_controls",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1626,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT2"
+            },
+            "default": {
+              "phpExpression": "$configured_breakpoints [ 'active_devices' ]"
+            },
+            "multiple": true,
+            "condition": {
+              "advanced_layout_full_width_custom": "yes",
+              "advanced_layout_full_screen_height": "yes"
+            }
+          },
+          "optionsSource": {
+            "phpExpression": "$configured_breakpoints [ 'devices_options' ]"
+          }
+        },
+        {
+          "key": "identity_image_size",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1648,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "default": {
+              "unit": "px"
+            },
+            "size_units": [
+              "px",
+              "%",
+              "em",
+              "rem",
+              "vw",
+              "custom"
+            ],
+            "range": {
+              "px": {
+                "min": 0,
+                "max": {
+                  "phpExpression": "$config [ 'style' ] [ 'identity_section' ] [ 'profile_image_max' ] ? ? 150"
+                }
+              }
+            },
+            "condition": {
+              "phpExpression": "$condition"
+            }
+          }
+        },
+        {
+          "key": "identity_image_shape",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1671,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": "circle",
+            "condition": {
+              "phpExpression": "$condition"
+            }
+          },
+          "optionKeys": [
+            "circle",
+            "square"
+          ]
+        },
+        {
+          "key": "identity_image_height",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1707,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "default": {
+              "unit": "px"
+            },
+            "size_units": [
+              "px",
+              "%",
+              "em",
+              "rem",
+              "custom"
+            ],
+            "range": {
+              "px": {
+                "min": 0,
+                "max": {
+                  "phpExpression": "$config [ 'style' ] [ 'identity_section' ] [ 'cover_image_max' ] ? ? 1000"
+                },
+                "step": 1
+              },
+              "%": {
+                "min": 0,
+                "max": 100
+              }
+            },
+            "condition": {
+              "phpExpression": "$condition"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "plugin": "elementor",
+      "path": "includes/base/widget-base.php",
+      "sha256": "60e0be31c629186c35c0a4e58234d034f0f7b259d7736e8848d2726ddfba0aef",
+      "class": "Elementor\\Widget_Base",
+      "controls": [
+        {
+          "key": "_skin",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 310,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: HIDDEN"
+            },
+            "default": {
+              "phpExpression": "$default_value"
+            }
+          }
+        },
+        {
+          "key": "_skin",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 319,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SELECT"
+            },
+            "default": {
+              "phpExpression": "$default_value"
+            }
+          },
+          "optionsSource": {
+            "phpExpression": "$skin_options"
+          }
+        }
+      ]
+    },
+    {
+      "plugin": "elementor",
+      "path": "includes/base/element-base.php",
+      "sha256": "3621e8eec65d41182f2213c0fb2c7a5da2d9e595b673c9c584ae39e10200c596",
+      "class": "Elementor\\Element_Base",
+      "controls": [
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotate_popover{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 918,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: POPOVER_TOGGLE"
+            },
+            "return_value": {
+              "phpExpression": "$transform_return_value"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotateZ_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 930,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotate_3d{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 952,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotateX_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 969,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_3d{$tab}!\" => '' , \"_transform_rotate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_rotateY_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 992,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_3d{$tab}!\" => '' , \"_transform_rotate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_perspective_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1015,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "max": 1000
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_rotate_popover{$tab}!\" => '' , \"_transform_rotate_3d{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_translate_popover{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1038,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: POPOVER_TOGGLE"
+            },
+            "return_value": {
+              "phpExpression": "$transform_return_value"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_translateX_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1050,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "size_units": [
+              "px",
+              "%",
+              "em",
+              "rem",
+              "vw",
+              "custom"
+            ],
+            "range": {
+              "%": {
+                "min": -100,
+                "max": 100
+              },
+              "px": {
+                "min": -1000,
+                "max": 1000
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_translate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_translateY_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1076,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "size_units": [
+              "px",
+              "%",
+              "em",
+              "rem",
+              "vh",
+              "custom"
+            ],
+            "range": {
+              "%": {
+                "min": -100,
+                "max": 100
+              },
+              "px": {
+                "min": -1000,
+                "max": 1000
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_translate_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_scale_popover{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1104,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: POPOVER_TOGGLE"
+            },
+            "return_value": {
+              "phpExpression": "$transform_return_value"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_keep_proportions{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1116,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            },
+            "default": "yes"
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_scale_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1127,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "max": 2,
+                "step": 0.1
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_scale_popover{$tab}!\" => '' , \"_transform_keep_proportions{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_scaleX_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1149,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "max": 2,
+                "step": 0.1
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_scale_popover{$tab}!\" => '' , \"_transform_keep_proportions{$tab}\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_scaleY_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1171,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "max": 2,
+                "step": 0.1
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_scale_popover{$tab}!\" => '' , \"_transform_keep_proportions{$tab}\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_skew_popover{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1195,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: POPOVER_TOGGLE"
+            },
+            "return_value": {
+              "phpExpression": "$transform_return_value"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_skewX_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1207,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_skew_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_skewY_effect{$tab}\""
+          },
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1229,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": -360,
+                "max": 360
+              }
+            },
+            "condition": {
+              "phpExpression": "[ \"_transform_skew_popover{$tab}!\" => '' , ]"
+            }
+          }
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_flipX_effect{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1253,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            }
+          },
+          "optionKeys": [
+            "transform"
+          ]
+        },
+        {
+          "key": {
+            "phpExpression": "\"_transform_flipY_effect{$tab}\""
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1272,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            }
+          },
+          "optionKeys": [
+            "transform"
+          ]
+        },
+        {
+          "key": "_transform_transition_hover",
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1292,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SLIDER"
+            },
+            "range": {
+              "px": {
+                "min": 0,
+                "max": 10000,
+                "step": 100
+              }
+            }
+          }
+        },
+        {
+          "key": "motion_fx_transform_x_anchor_point",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1346,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            },
+            "conditions": {
+              "phpExpression": "$transform_origin_conditions"
+            }
+          },
+          "optionKeys": [
+            "left",
+            "center",
+            "right"
+          ]
+        },
+        {
+          "key": "motion_fx_transform_y_anchor_point",
+          "method": "add_responsive_control",
+          "receiver": "$this",
+          "responsive": true,
+          "line": 1374,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: CHOOSE"
+            },
+            "conditions": {
+              "phpExpression": "$transform_origin_conditions"
+            }
+          },
+          "optionKeys": [
+            "top",
+            "center",
+            "bottom"
+          ]
+        },
+        {
+          "key": {
+            "phpExpression": "'hide_' . $breakpoint_key"
+          },
+          "method": "add_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 1419,
+          "constraints": {
+            "type": {
+              "phpExpression": "Controls_Manager :: SWITCHER"
+            },
+            "default": "",
+            "return_value": {
+              "phpExpression": "'hidden-' . $breakpoint_key"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "plugin": "elementor",
+      "path": "includes/base/controls-stack.php",
+      "sha256": "16cb468248525bd7cfb408d2694801cf6517d6b070d9b4f52dd3911e679e1259",
+      "class": "Elementor\\Controls_Stack",
+      "controls": [
+        {
+          "key": {
+            "phpExpression": "$control_args [ 'parent' ]"
+          },
+          "method": "update_control",
+          "receiver": "$this",
+          "responsive": false,
+          "line": 984,
+          "constraints": {}
+        }
+      ]
+    }
+  ]
+}

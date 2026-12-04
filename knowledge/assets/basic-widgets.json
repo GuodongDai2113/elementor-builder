@@ -1,0 +1,208 @@
+{
+  "title": "Nine basic widgets (replace sample images)",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "c000001",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column"
+      },
+      "elements": [
+        {
+          "id": "a000001",
+          "elType": "widget",
+          "widgetType": "heading",
+          "isInner": false,
+          "settings": {
+            "title": "Basic widget examples",
+            "header_size": "h2",
+            "align": "start",
+            "typography_typography": "custom",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 36,
+              "sizes": []
+            },
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 26,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "a000002",
+          "elType": "widget",
+          "widgetType": "button",
+          "isInner": false,
+          "settings": {
+            "text": "View details",
+            "link": {
+              "url": "https://example.com/details"
+            },
+            "align": "left",
+            "selected_icon": {
+              "value": "fas fa-arrow-right",
+              "library": "fa-solid"
+            },
+            "icon_align": "row-reverse",
+            "background_background": "classic",
+            "background_color": "#2563EB",
+            "button_text_color": "#FFFFFF"
+          },
+          "elements": []
+        },
+        {
+          "id": "a000003",
+          "elType": "widget",
+          "widgetType": "image",
+          "isInner": false,
+          "settings": {
+            "image": {
+              "id": 0,
+              "url": "https://example.com/replace-with-your-image.jpg"
+            },
+            "image_size": "full",
+            "caption_source": "custom",
+            "caption": "Replace this with your own image",
+            "link_to": "none",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "a000004",
+          "elType": "widget",
+          "widgetType": "icon-list",
+          "isInner": false,
+          "settings": {
+            "view": "traditional",
+            "icon_list": [
+              {
+                "_id": "b000001",
+                "text": "Editable content",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                },
+                "link": {
+                  "url": ""
+                }
+              },
+              {
+                "_id": "b000002",
+                "text": "Responsive settings",
+                "selected_icon": {
+                  "value": "fas fa-check",
+                  "library": "fa-solid"
+                },
+                "link": {
+                  "url": ""
+                }
+              }
+            ],
+            "icon_align": "start"
+          },
+          "elements": []
+        },
+        {
+          "id": "a000005",
+          "elType": "widget",
+          "widgetType": "image-box",
+          "isInner": false,
+          "settings": {
+            "image": {
+              "id": 0,
+              "url": "https://example.com/replace-with-your-image.jpg"
+            },
+            "thumbnail_size": "full",
+            "title_text": "Image and text",
+            "description_text": "Replace with a real product or service description.",
+            "title_size": "h3",
+            "position": "top",
+            "image_size": {
+              "unit": "%",
+              "size": 50,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "a000006",
+          "elType": "widget",
+          "widgetType": "html",
+          "isInner": false,
+          "settings": {
+            "html": "<div class=\"sample-note\">An HTML widget example.</div>"
+          },
+          "elements": []
+        },
+        {
+          "id": "a000007",
+          "elType": "widget",
+          "widgetType": "divider",
+          "isInner": false,
+          "settings": {
+            "style": "solid",
+            "look": "line_text",
+            "text": "More content",
+            "html_tag": "span",
+            "color": "#CBD5E1",
+            "width": {
+              "unit": "%",
+              "size": 100,
+              "sizes": []
+            },
+            "weight": {
+              "unit": "px",
+              "size": 1,
+              "sizes": []
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "a000008",
+          "elType": "widget",
+          "widgetType": "counter",
+          "isInner": false,
+          "settings": {
+            "starting_number": 0,
+            "ending_number": 1200,
+            "duration": 2000,
+            "thousand_separator": "yes",
+            "thousand_separator_char": "",
+            "suffix": "+",
+            "title": "Sample count",
+            "title_tag": "div"
+          },
+          "elements": []
+        },
+        {
+          "id": "a000009",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "isInner": false,
+          "settings": {
+            "editor": "<p>This is editable <strong>rich text</strong>.</p>",
+            "align": "start",
+            "text_color": "#334155",
+            "text_columns": "1"
+          },
+          "elements": []
+        }
+      ]
+    }
+  ]
+}

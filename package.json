@@ -1,0 +1,20 @@
+{
+  "name": "elementor-builder",
+  "version": "0.1.0",
+  "description": "Elementor 设定查询与本地页面树编辑 MCP",
+  "author": "JellyDai",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "bin": { "elementor-builder-mcp": "./build/bin/elementor-builder-mcp.js" },
+  "files": ["build/bin", "build/src", "knowledge", "scripts/validate_elementor.py", "README.md", ".env.example"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node build/bin/elementor-builder-mcp.js",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.29.0", "zod": "^3.25.76" },
+  "devDependencies": { "@types/node": "^24.0.10", "typescript": "^5.8.3" }
+}

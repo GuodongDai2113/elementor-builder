@@ -1,0 +1,239 @@
+{
+  "title": "Responsive three-column Grid",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": [],
+  "content": [
+    {
+      "id": "a100000",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "container_type": "grid",
+        "content_width": "full",
+        "grid_columns_grid": {
+          "unit": "fr",
+          "size": 3,
+          "sizes": []
+        },
+        "grid_columns_grid_tablet": {
+          "unit": "fr",
+          "size": 2,
+          "sizes": []
+        },
+        "grid_columns_grid_mobile": {
+          "unit": "fr",
+          "size": 1,
+          "sizes": []
+        },
+        "grid_rows_grid": {
+          "unit": "fr",
+          "size": 1,
+          "sizes": []
+        },
+        "grid_gaps": {
+          "unit": "px",
+          "row": "24",
+          "column": "24",
+          "isLinked": true
+        },
+        "grid_auto_flow": "row",
+        "grid_align_items": "stretch",
+        "padding": {
+          "unit": "px",
+          "top": "24",
+          "right": "24",
+          "bottom": "24",
+          "left": "24",
+          "isLinked": true
+        },
+        "_element_id": "features"
+      },
+      "elements": [
+        {
+          "id": "a100001",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "24",
+              "bottom": "24",
+              "left": "24",
+              "isLinked": true
+            },
+            "background_background": "classic",
+            "background_color": "#F8FAFC",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_color": "#E2E8F0",
+            "border_radius": {
+              "unit": "px",
+              "top": "16",
+              "right": "16",
+              "bottom": "16",
+              "left": "16",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "b100011",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Plan",
+                "header_size": "h3"
+              },
+              "elements": []
+            },
+            {
+              "id": "b100012",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Define a clear page structure.</p>"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "a100002",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "24",
+              "bottom": "24",
+              "left": "24",
+              "isLinked": true
+            },
+            "background_background": "classic",
+            "background_color": "#F8FAFC",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_color": "#E2E8F0",
+            "border_radius": {
+              "unit": "px",
+              "top": "16",
+              "right": "16",
+              "bottom": "16",
+              "left": "16",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "b100021",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Build",
+                "header_size": "h3"
+              },
+              "elements": []
+            },
+            {
+              "id": "b100022",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Compose editable content widgets.</p>"
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "a100003",
+          "elType": "container",
+          "isInner": false,
+          "settings": {
+            "container_type": "flex",
+            "content_width": "full",
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "24",
+              "bottom": "24",
+              "left": "24",
+              "isLinked": true
+            },
+            "background_background": "classic",
+            "background_color": "#F8FAFC",
+            "border_border": "solid",
+            "border_width": {
+              "unit": "px",
+              "top": "1",
+              "right": "1",
+              "bottom": "1",
+              "left": "1",
+              "isLinked": true
+            },
+            "border_color": "#E2E8F0",
+            "border_radius": {
+              "unit": "px",
+              "top": "16",
+              "right": "16",
+              "bottom": "16",
+              "left": "16",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "b100031",
+              "elType": "widget",
+              "widgetType": "heading",
+              "isInner": false,
+              "settings": {
+                "title": "Adapt",
+                "header_size": "h3"
+              },
+              "elements": []
+            },
+            {
+              "id": "b100032",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "isInner": false,
+              "settings": {
+                "editor": "<p>Set mobile-specific layout values.</p>"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
